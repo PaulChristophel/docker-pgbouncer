@@ -44,8 +44,8 @@
     },
     "tumbleweed": {
       "name": "tumbleweed",
-      "version": "20261202",
-      "base": "docker.io/opensuse/tumbleweed:latest@sha256:de198006bb92ea500f18a3b34fc8d06f2aab019e0eeb42f0963e002633ab2f4f"
+      "version": "20261203",
+      "base": "docker.io/opensuse/tumbleweed:latest@sha256:2c58fc1107c741f8384cd5245ad91274aea85362699c870e1cefd0627006fb59"
     }
   },
   "variants": [
